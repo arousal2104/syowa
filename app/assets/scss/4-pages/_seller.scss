@@ -1,0 +1,103 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  seller
+  ----------------
+*/
+
+.seller {
+
+  .hero-m {
+    background: url("../img/seller/bg-hero.png") 50% / cover no-repeat;
+    height: 490px;
+    @media #{vars.$sp} {
+      background: url("../img/seller/bg-hero-sp.png") 50% / cover no-repeat;
+      height: 500px;
+    }
+    &__box--lead {
+      color: #000;
+      margin-bottom: 40px;
+      @media #{vars.$sp} {
+        margin-bottom: 20px;
+      }
+    }
+    .ttl-primary-lower {
+      line-height: 1.5;
+      margin-bottom: 60px;
+      @media #{vars.$sp} {
+
+      }
+    }
+    .more {
+      font-size: 20px;
+      @media #{vars.$sp} {
+        font-size: 16px;
+      }
+    }
+  }
+
+  .assessment {
+    background: url("../img/seller/bg-assessment.webp") 100% 50% / cover no-repeat;
+    .desc {
+      width: calc(100% / 2 - 30px);
+      @media #{vars.$sp} {
+        width: 100%;
+      }
+      .ttl-secondary {
+        color: #013D7E;
+        text-align: left;
+        margin-bottom: 30px;
+        @media #{vars.$sp} {
+          margin-bottom: 15px;
+          text-align: center;
+        }
+      }
+      &__txt {
+        font-weight: 500;
+        margin-bottom: 30px;
+        @media #{vars.$sp} {
+          margin-bottom: 15px;
+        }
+      }
+      .more {
+        // width: 400px;
+        color: #fff;
+        background: #FF5A57;
+        margin: 0;
+        border: 2px solid #FF5A57;
+        @media #{vars.$sp} {
+          // width: 85%;
+          margin: 0 auto;
+        }
+        &:before {
+          border-top: solid 3px #fff;
+          border-right: solid 3px #fff;
+          transform: rotate(45deg);
+        }
+        &::after {
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 30px;
+          margin: auto;
+          width: 30px;
+          height: 25px;
+          background: url("../img/seller/icon-assessment.svg") 50% / contain no-repeat;
+        }
+        &:hover {
+          background: #e84b48;
+        } 
+      }
+    }
+    .graph {
+      width: calc(100% / 2 - 30px);
+      @media #{vars.$sp} {
+        width: 100%;
+        margin-bottom: 15px;
+      }
+    }
+  }
+
+
+}

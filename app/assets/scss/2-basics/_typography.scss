@@ -1,0 +1,15 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  文章のスタイル設定
+  ----------------
+*/
+
+body {
+  font-family: vars.$font-family;
+  font-size: 16px;
+  line-height: 1.75;
+  @media #{vars.$sp} {
+    font-size: 14px;
+  }
+}

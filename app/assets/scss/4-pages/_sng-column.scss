@@ -1,0 +1,18 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  sng-column
+  ----------------
+*/
+
+.sng-column {
+
+  .main-conts {
+    background: #fff;
+    padding: 40px;
+    @media #{vars.$sp} {
+      padding: 15px;
+    }
+  }
+
+}

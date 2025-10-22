@@ -1,0 +1,18 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  arc-news
+  ----------------
+*/
+
+.arc-news {
+
+  .main-conts {
+    background: #fff;
+    padding: 40px;
+    @media #{vars.$sp} {
+      padding: 15px;
+    }
+  }
+
+}

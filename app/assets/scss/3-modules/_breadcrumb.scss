@@ -1,0 +1,49 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  パンくずのスタイル設定
+  ----------------
+*/
+
+.breadcrumb {
+  font-size: 14px;
+  @media #{vars.$sp} {
+    font-size: 12px;
+  }
+  .containers {
+    padding: 5px 15px;
+  }
+  ul {
+    li {
+      position: relative;
+
+      &:not(:last-child) {
+        margin-right: 40px;
+
+        @media #{vars.$sp} {
+          margin-right: 20px;
+        }
+
+        &::before {
+          content: '>';
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          right: -25px;
+          margin: auto;
+
+          @media #{vars.$sp} {
+            right: -14px;
+          }
+        }
+      }
+
+      a {
+        &:hover {
+          opacity: 1;
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,143 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  login
+  ----------------
+*/
+
+.login {
+  // height: 100vh;
+  // display: flex;
+  // flex-direction: column;
+  // justify-content: center;
+  &__had {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    // text-align: center;
+    margin-bottom: 30px;
+    @media #{vars.$sp} {
+      margin-bottom: 15px;
+    }
+  }
+  &__ttl {
+    text-align: center;
+    margin-bottom: 25px;
+    @media #{vars.$sp} {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+    img {
+      width: 273px;
+    }
+  }
+  .form {
+    width: 400px;
+    margin: 0 auto 40px;
+    background: #fff;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.16);
+    @media #{vars.$sp} {
+      width: 100%;
+      margin: 0 auto 20px;
+    }
+    &__ttl {
+      background: #003d7e;
+      color: #fff;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 15px;
+      border-bottom: 0;
+      @media #{vars.$sp} {
+        font-size: 16px;
+        padding: 10px;
+      }
+    }
+    &__box {
+      padding: 30px;
+      @media #{vars.$sp} {
+        padding: 15px;
+      }
+      label {
+        margin-bottom: 10px;
+        display: block;
+      }
+      small {
+        font-size: 12px;
+      }
+      
+    }
+    &__group {
+      margin-bottom: 15px;
+    }
+    &__forget {
+      text-align: center;
+      margin-bottom: 30px;
+      .txt-link {
+        display: inline;
+        font-size: 13px;
+        color: #1a0dab;
+        text-decoration: underline;
+      }
+    }
+    &__error {
+      color: red;
+    }
+    
+  
+    input[type="text"],
+    input[type="password"],
+    input[type="email"] {
+      font-size: 16px;
+      width: 100%;
+      padding: 5px 10px;
+      border: 1px solid #BBBBBB;
+      border-radius: 3px;
+      background: #fff;
+      height: 40px;
+      @media #{vars.$sp} {
+        font-size: 16px;
+      }
+      &::placeholder {
+        font-size: 13px;
+        font-weight: bold;
+        color: #A5A5A5;
+      }
+    }
+    .submit {
+      display: block;
+      width: 340px;
+      background: #0057b8;
+      border-radius: 3px;
+      text-align: center;
+      color: #fff;
+      font-weight: 700;
+      padding: 15px;
+      margin: 0 auto;
+      @media #{vars.$sp} {
+        width: 100%;
+      }
+    }
+    
+  }
+  .entry {
+    display: block;
+    width: 340px;
+    border: 1px solid #0057b8;
+    background: #fff;
+    color: #0057b8;
+    border-radius: 3px;
+    text-align: center;
+    font-weight: 700;
+    padding: 15px;
+    margin: 0 auto;
+    @media #{vars.$sp} {
+      width: 100%;
+    }
+    &:hover {
+      // opacity: 1;
+      // background: #0057b8;
+      // color: #fff;
+    }
+  }
+}

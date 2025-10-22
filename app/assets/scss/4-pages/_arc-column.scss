@@ -1,0 +1,18 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  arc-column
+  ----------------
+*/
+
+.arc-column {
+
+  .hero-m {
+    background: url("../img/column/bg-hero.png") 50% / cover no-repeat;
+  }
+
+  .latest {
+    background: url("../img/column/bg-latest.png") 100% 50% / cover no-repeat;
+  }
+
+}

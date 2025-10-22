@@ -1,0 +1,78 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="arc-property bg-G">
+
+  <section class="hero-m core">
+    <div class="containers">
+      <div class="hero-m__box">
+        <h1 class="ttl-primary-lower">事業用不動産（事業用地）一覧</h1>
+        <div class="hero-m__box--lead">関東県内の事業用不動産をお探しの方へ<br>ZEUS INBESTでお取り扱いの物件をご紹介いたします。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="login">
+    <div class="containers">
+      <div class="login__had">
+        <p>非公開物件の詳細を見るにはログインが必要です。<br>ID/パスワードを入力してください。<br>初めてログインする方、パスワードを忘れた方は、ユーザー登録してください。</p>
+      </div>
+      <h1 class="login__ttl"><img src="<?php echo assets_path() ?>img/common/logo.svg" alt="ZEUS INBEST" loading="lazy" decoding="async" width="273" height="70"></h1>
+
+      <form action="" class="form">
+        <div class="form__ttl">ログイン</div>
+        <div class="form__box">
+          <div class="form__error">IDまたはパスワードに誤りがあります。</div>
+          <div class="form__group">
+            <label for="email">メールアドレス<small>（フリーアドレスはご利用になれません）</small></label>
+            <input type="email" id="email">
+          </div>
+          <div class="form__group">
+            <label for="password">パスワード</label>
+            <input type="password" id="password">
+          </div>
+          <div class="form__forget"><a href="#" class="txt-link">パスワードをお忘れの方</a></div>
+          <div><button type="submit" class="submit">ログイン</button></div>
+        </div>
+      </form>
+
+      <div class="login__had">
+        <p>初めてログインする方はユーザー登録を行ってください。<br>パスワードを忘れた方も、お手数ですが再度ユーザー登録をお願いいたします。</p>
+      </div>
+
+      <a href="<?php echo esc_url(home_url('/')); ?>property/register/" class="entry">ユーザー登録</a>
+    </div>
+  </section>
+
+  <?php get_template_part('template-parts/floating-bnr'); ?>
+
+  <section class="breadcrumb">
+    <div class="containers">
+      <ul class="flex fS">
+        <li><a href="<?php echo esc_url(home_url('/')); ?>">トップ</a></li>
+        <li>ログイン</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+{% endblock %}
